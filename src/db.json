@@ -1,0 +1,164 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "title": "Harry Potter™ X SHEGLAM Happee Birthdae Harry Blush",
+      "price": "$9.49",
+      "color": "pink",
+      "Net Content": "7g",
+      "category": "Face Makeup",
+      "subcategory": "Blush",
+      "about": "Celebrate every day like it's your birthday with Happee Birthdae Harry Blush! Inspired by the homemade charm of Harry's first-ever birthday cake, this pressed powder blush delivers a rosy pink hue that gives your cheeks a soft, magical glow. Featuring a smooth buildable formula, this blush adds just the right pop of color-because everyone deserves a little bit of sweetness.",
+      "image": "/images/products/Harry Potter™ X SHEGLAM Happee Birthdae Harry Blush.jpg"
+    },
+    {
+      "id": "2",
+      "title": "Color Bloom Liquid Blush-Petal Talk",
+      "price": "$7.49",
+      "color": "Pink Slip",
+      "Net Content": "5.2ML",
+      "category": "Face Makeup",
+      "subcategory": "Blush",
+      "about": "Get flushed with our Color Bloom Liquid Blush, featuring nourishing ingredients and a long-wearing, lightweight gel-cream formula that loves your skin. A sponge tip applicator applies highly pigmented, matte color like a dream and leaves your cheeks pretty 'n plump!",
+      "image": "/images/products/Color Bloom Liquid Blush-Petal Talk.jpg"
+    },
+    {
+      "id": "3",
+      "title": "Berry Cute Cake Blush",
+      "price": "$7.99",
+      "color": "Pink ",
+      "Net Content": "4.5ML",
+      "category": "Face Makeup",
+      "subcategory": "Blush",
+      "about": "The dreamy pink flush is served! Slay at any bake-off with our Berry Cute Cake Blush. With its silky texture and high blendability, your look is sure to steal the hearts of anyone with a sweet tooth!",
+      "image": "/images/products/Berry Cute Cake Blush.jpg"
+    },
+    {
+      "id": "4",
+      "title": "Good Grip Ultra-Blur Primer",
+      "price": "$10.49",
+      "color": "Pink ",
+      "Net Content": "30ML",
+      "category": "Face Makeup",
+      "subcategory": "Primer",
+      "about": "Keep your look on lock with our Good Grip Ultra-Blur Primer, the multitasking must-have that grips makeup while serving an instantly smooth, soft-focus finish. This gripping formula helps foundation adhere evenly for longer-lasting wear with less caking, all while visibly blurring pores and uneven texture for a flawless matte effect. Infused with niacinamide, it helps improve the look of enlarged pores over time while keeping excess shine in check throughout the day.",
+      "image": "/images/products/Good Grip Ultra-Blur Primer.jpg"
+    },
+    {
+      "id": "5",
+      "title": "Good Grip Hydrating Primer",
+      "price": "$7.99",
+      "color": "Mint Blue ",
+      "Net Content": "30ML",
+      "category": "Face Makeup",
+      "subcategory": "Primer",
+      "about": "Buckle in base makeup, because you're not going anywhere! Our newest oil and silicone-free primer features a refreshing gel texture that makes your skin soft, smooth, healthy, and moist.",
+      "image": "/images/products/Good Grip Hydrating Primer.jpg"
+    },
+    {
+      "id": "6",
+      "title": "Triple Threat Correcting Primer",
+      "price": "$7.99",
+      "color": "Multicolor ",
+      "Net Content": "30ML",
+      "category": "Face Makeup",
+      "subcategory": "Primer",
+      "about": "Perfect skin is just a swirl away with our new Color Correcting Primer! This three-color spiral primer adds a touch of color correction, brightening, and concealing to your base makeup.",
+      "image": "/images/products/Triple Threat Correcting Primer.jpg"
+    },
+    {
+      "id": "7",
+      "title": "Even Better Color Correcting Primer-Green",
+      "price": "$7.99",
+      "color": "Green ",
+      "Net Content": "30ML",
+      "category": "Face Makeup",
+      "subcategory": "Primer",
+      "about": "Color correct, and slay all day with this targeted tone-balancing primer! Available in two complexion-enhancing shades.",
+      "image": "/images/products/Even Better Color Correcting Primer-Green.jpg"
+    },
+    {
+      "id": "8",
+      "title": "Sunlit Silk Highlighting Body Oil-Eros",
+      "price": "$8.99",
+      "color": "Eros ",
+      "Net Content": "30ML",
+      "category": "Face Makeup",
+      "subcategory": "Highlighter",
+      "about": "Glow like it's golden hour all the time. This silky body oil melts into skin like a second layer, delivering a natural.",
+      "image": "/images/products/Sunlit Silk Highlighting Body Oil-Eros.jpg "
+    },
+    {
+      "id": "9",
+      "title": "Go Go Glow Highlighting Body Mist-Gold",
+      "price": "$8.99",
+      "color": "Gold ",
+      "Net Content": "30ML",
+      "category": "Face Makeup",
+      "subcategory": "Highlighter",
+      "about": "Shine bright like a diamond! Get ready to go, go, GLOW with our Highlighting Body Mist.",
+      "image": "/images/products/Go Go Glow Highlighting Body Mist-Gold.jpg "
+    },
+    {
+      "id": "10",
+      "title": "Hello Kitty SHEGLAM Bow-Utiful Highlighting Body Mist-Kitty Glow",
+      "price": "$10.99",
+      "color": "Kitty Glow ",
+      "Net Content": "12g",
+      "category": "Face Makeup",
+      "subcategory": "Highlighter",
+      "about": "Bring Kitty's sparkling charm with you everywhere and anywhere with our Bow-utiful Highlighting Body Mist! Made using a variety of pearlescent powders in varying sizes, this bosy mist offers a stunning prism-like reflective shine that'll have you looking bow-utiful, just like Kitty! ",
+      "image": "/images/products/Hello Kitty｜SHEGLAM Bow-Utiful Highlighting Body Mist-Kitty Glow.jpg "
+    },
+    {
+      "id": "11",
+      "title": "Sun Sculpt Liquid Contour-Hazelnut Latte",
+      "price": "$7.49",
+      "color": "Hazelnut Latte",
+      "Net Content": "5.2ml",
+      "category": "Face Makeup",
+      "subcategory": "Contour",
+      "about": "Stun in sun-kissed perfection with our Sun Sculpt Liquid Contour! Get a sculpted and snatched look with our highly pigmented, super blendable and long-wearing formula that will have everyone asking Did you just come from vacay?!",
+      "image": "/images/products/Sun Sculpt Liquid Contour-Hazelnut Latte.jpg "
+    },
+    {
+      "id": "12",
+      "title": "Fine Line 2-In-1 Nose Contour & Highlight Pen 05 Soft Tan Brand Beauty Cosmetic Makeup For Women And Girls",
+      "price": "$6.49",
+      "color": "Soft Tan",
+      "Net Content": "0.5g+0.5g",
+      "category": "Face Makeup",
+      "subcategory": "Contour",
+      "about": "Achieve a smooth and sculpted nose or overall beat in seconds with our creamy, foolproof 2-in-1 highlight and contour pen! ",
+      "image": "/images/products/Fine Line 2-In-1 Nose Contour & Highlight Pen 05 Soft Tan Brand Beauty Cosmetic Makeup For Women And Girls.jpg "
+    }
+  ],
+  
+  "users": [
+    {
+      "id": "1",
+      "name": "سارا محمدی",
+      "email": "sara.mohammadi@example.com",
+      "phone": "09123456789"
+    },
+    {
+      "id": "2",
+      "name": "نگار رضایی",
+      "email": "negar.rezaei@example.com",
+      "phone": "09187654321"
+    },
+    {
+      "id": "3",
+      "name": "مریم کریمی",
+      "email": "maryam.karimi@example.com",
+      "phone": "09112223344"
+    },
+    {
+      "id": "4",
+      "name": "الناز احمدی",
+      "email": "elnaz.ahmadi@example.com",
+      "phone": "09351234567"
+    }
+  ]
+ 
+}
